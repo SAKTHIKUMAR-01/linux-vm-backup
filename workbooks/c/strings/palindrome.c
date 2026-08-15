@@ -1,0 +1,19 @@
+#include<stdio.h>
+#include<string.h>
+int main(){
+	char str[100];
+	char str2[100];
+	printf("Enter a string: ");
+	scanf("%s",str);
+	int len=strlen(str),f=0;
+	for(int i=0;i<len/2;i++){
+		if(str[i]!=str[len-i-1]){
+			printf("Not a palindrome:");
+			f=1;
+			break;
+		}
+		
+	}
+	if(f==0)
+		printf("Palindrome");
+}

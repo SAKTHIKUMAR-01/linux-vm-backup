@@ -1,0 +1,1586 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0"
+      xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
+      xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
+>
+  <bookmark href="file:///home/dexter/c_prog/hello.i" added="2026-07-08T04:51:55.204936Z" modified="2026-07-08T04:51:55.204940Z" visited="2026-07-08T04:51:55.204937Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-08T04:51:55.204938Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/c_prog/hello.s" added="2026-07-08T05:37:48.098516Z" modified="2026-07-08T05:38:32.154207Z" visited="2026-07-08T05:37:48.098517Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-08T05:38:32.154205Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/c_prog/hello.c" added="2026-07-09T05:34:54.362583Z" modified="2026-07-10T05:09:12.737941Z" visited="2026-07-09T05:34:54.362583Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-10T05:09:12.737939Z" count="5"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/c_prog/prog_1.c" added="2026-07-09T05:38:00.154992Z" modified="2026-07-09T05:39:34.768322Z" visited="2026-07-09T05:38:00.154994Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-09T05:39:34.768320Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/c_prog/prog_02" added="2026-07-09T05:46:36.731698Z" modified="2026-07-09T05:47:03.637106Z" visited="2026-07-09T05:46:36.731699Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-09T05:47:03.637104Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/c_prog/cla.c" added="2026-07-10T04:45:09.837164Z" modified="2026-07-10T04:50:06.334416Z" visited="2026-07-10T04:45:09.837165Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-10T04:50:06.334407Z" count="6"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/c_prog/cla2.c" added="2026-07-10T05:02:21.049649Z" modified="2026-07-10T05:13:53.156965Z" visited="2026-07-10T05:02:21.049650Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-10T05:13:53.156963Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/c_prog/cla3.c" added="2026-07-10T05:41:03.352145Z" modified="2026-07-10T05:51:51.445530Z" visited="2026-07-10T05:41:03.352147Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-10T05:51:51.445528Z" count="10"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/linux_labs/linux_commands.txt" added="2026-07-12T11:06:56.733028Z" modified="2026-07-12T11:06:56.733032Z" visited="2026-07-12T11:06:56.733028Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-12T11:06:56.733029Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/linux_labs/notes.txt" added="2026-07-12T11:07:15.404487Z" modified="2026-07-12T11:07:15.404491Z" visited="2026-07-12T11:07:15.404487Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-12T11:07:15.404489Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/cla/cla01.c" added="2026-07-12T11:12:23.197510Z" modified="2026-07-12T11:12:23.197514Z" visited="2026-07-12T11:12:23.197511Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-12T11:12:23.197512Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/cla/cla02/cla02.c" added="2026-07-12T11:43:17.050567Z" modified="2026-07-12T11:44:23.948787Z" visited="2026-07-12T11:43:17.050568Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-12T11:44:23.948784Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/cla/cla03/cla03.c" added="2026-07-12T11:48:47.481980Z" modified="2026-07-12T11:49:42.857903Z" visited="2026-07-12T11:48:47.481981Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-12T11:49:42.857901Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/cla/cla04/cla04.c" added="2026-07-12T11:53:25.392920Z" modified="2026-07-12T11:54:50.227466Z" visited="2026-07-12T11:53:25.392920Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-12T11:54:50.227464Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/cla/cla05/cla05.c" added="2026-07-12T12:01:00.463968Z" modified="2026-07-12T12:19:20.655973Z" visited="2026-07-12T12:01:00.463969Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-12T12:19:20.655972Z" count="11"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/cla/cla06/clao6.c" added="2026-07-12T12:39:30.151071Z" modified="2026-07-12T12:41:17.779836Z" visited="2026-07-12T12:39:30.151072Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-12T12:41:17.779834Z" count="7"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/cla/cla07/cla07.c" added="2026-07-12T12:45:50.653561Z" modified="2026-07-12T12:49:46.580360Z" visited="2026-07-12T12:45:50.653562Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-12T12:49:46.580358Z" count="7"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/cla/cla08/cla08.c" added="2026-07-12T12:52:02.367000Z" modified="2026-07-12T12:52:02.367005Z" visited="2026-07-12T12:52:02.367001Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-12T12:52:02.367003Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/cla/cla09/cla09.c" added="2026-07-12T12:56:03.167811Z" modified="2026-07-12T12:56:43.679973Z" visited="2026-07-12T12:56:03.167812Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-12T12:56:43.679971Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/cla/cla10/cla10.c" added="2026-07-12T13:01:52.518660Z" modified="2026-07-12T13:01:52.518666Z" visited="2026-07-12T13:01:52.518661Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-12T13:01:52.518663Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/sqrt/sqnr.c" added="2026-07-14T02:17:42.175059Z" modified="2026-07-14T02:18:12.335268Z" visited="2026-07-14T02:17:42.175062Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-14T02:18:12.335266Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/functions/sample1.c" added="2026-07-14T04:57:14.714639Z" modified="2026-07-14T15:51:30.613499Z" visited="2026-07-14T04:57:14.714656Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-14T15:51:30.613496Z" count="20"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/functions/sample2.c" added="2026-07-14T05:26:59.529090Z" modified="2026-07-14T15:52:04.957619Z" visited="2026-07-14T05:26:59.529090Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-14T15:52:04.957617Z" count="10"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/functions/sample3.c" added="2026-07-14T05:41:57.614532Z" modified="2026-07-14T15:52:23.396729Z" visited="2026-07-14T05:41:57.614532Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-14T15:52:23.396727Z" count="6"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/functions/sample4.c" added="2026-07-14T05:47:42.764931Z" modified="2026-07-14T15:52:46.922129Z" visited="2026-07-14T05:47:42.764931Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-14T15:52:46.922127Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/functions/sample5.c" added="2026-07-14T05:56:07.503104Z" modified="2026-07-14T15:53:19.824976Z" visited="2026-07-14T05:56:07.503105Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-14T15:53:19.824973Z" count="6"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/loop/floop.c" added="2026-07-15T04:05:41.169860Z" modified="2026-07-15T04:05:41.170215Z" visited="2026-07-15T04:05:41.169861Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-15T04:05:41.169862Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/loop/fl1.c" added="2026-07-15T04:08:15.632796Z" modified="2026-07-15T04:38:23.473128Z" visited="2026-07-15T04:08:15.632797Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-15T04:38:23.473126Z" count="8"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/loop/fl2.c" added="2026-07-15T04:14:28.521680Z" modified="2026-07-15T04:59:10.499751Z" visited="2026-07-15T04:14:28.521681Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-15T04:59:10.499749Z" count="7"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/loop/fl3.c" added="2026-07-15T04:41:35.101658Z" modified="2026-07-15T05:17:43.385157Z" visited="2026-07-15T04:41:35.101658Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-15T05:17:43.385155Z" count="9"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/loop/fl4.c" added="2026-07-15T04:54:57.480748Z" modified="2026-07-15T04:56:14.568053Z" visited="2026-07-15T04:54:57.480749Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-15T04:56:14.568051Z" count="5"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/loop/pattern1.c" added="2026-07-15T05:30:15.881958Z" modified="2026-07-16T04:53:54.151115Z" visited="2026-07-15T05:30:15.881958Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-16T04:53:54.151113Z" count="27"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/loop/pattern2.c" added="2026-07-15T06:08:21.933582Z" modified="2026-07-16T04:09:49.912011Z" visited="2026-07-15T06:08:21.933583Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-16T04:09:49.912006Z" count="32"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/loop/patterrn3.c" added="2026-07-16T04:10:13.769352Z" modified="2026-07-16T04:19:19.900994Z" visited="2026-07-16T04:10:13.769353Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-16T04:19:19.900991Z" count="25"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/loop/pattern4.c" added="2026-07-16T04:26:10.695359Z" modified="2026-07-16T04:34:39.496506Z" visited="2026-07-16T04:26:10.695360Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-16T04:34:39.496503Z" count="15"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/loop/pattern5.c" added="2026-07-16T04:38:12.053280Z" modified="2026-07-16T04:41:43.922969Z" visited="2026-07-16T04:38:12.053281Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-16T04:41:43.922967Z" count="11"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/loop/pattern6.c" added="2026-07-16T04:49:35.358317Z" modified="2026-07-16T05:36:52.092047Z" visited="2026-07-16T04:49:35.358318Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-16T05:36:52.092045Z" count="14"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/git/repost/Linux_01" added="2026-07-16T08:54:02.917626Z" modified="2026-07-16T08:54:02.917630Z" visited="2026-07-16T08:54:02.917626Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-16T08:54:02.917628Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/.bashrc" added="2026-07-17T04:01:42.637918Z" modified="2026-07-17T04:11:14.355909Z" visited="2026-07-17T04:01:42.637918Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-17T04:11:14.355907Z" count="8"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/Documents/asdf.txt" added="2026-07-17T08:29:48.805431Z" modified="2026-07-17T08:30:04.541345Z" visited="2026-07-17T08:29:48.805431Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-zerosize"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-17T08:30:04.541344Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/Documents/myscript.sh" added="2026-07-17T08:33:12.693888Z" modified="2026-07-17T08:33:12.693895Z" visited="2026-07-17T08:33:12.693889Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-shellscript"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-17T08:33:12.693891Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/test1/pg1.c" added="2026-07-20T09:30:00.774210Z" modified="2026-07-20T09:53:38.692699Z" visited="2026-07-20T09:30:00.774210Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-20T09:53:38.692698Z" count="5"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/test1/pg2.c" added="2026-07-21T04:05:45.596199Z" modified="2026-07-21T04:17:42.446958Z" visited="2026-07-21T04:05:45.596200Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-21T04:17:42.446956Z" count="15"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/test1/pg3.c" added="2026-07-21T04:31:35.792888Z" modified="2026-07-21T04:32:40.122487Z" visited="2026-07-21T04:31:35.792889Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-21T04:32:40.122486Z" count="7"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/test1/pg4.c" added="2026-07-21T04:34:58.376952Z" modified="2026-07-21T04:34:58.376955Z" visited="2026-07-21T04:34:58.376953Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-21T04:34:58.376954Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/test1/digits.c" added="2026-07-21T04:43:58.684079Z" modified="2026-07-21T04:56:12.574465Z" visited="2026-07-21T04:43:58.684079Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-21T04:56:12.574464Z" count="14"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/test1/pattern.c" added="2026-07-21T05:55:23.381702Z" modified="2026-07-21T05:58:32.040265Z" visited="2026-07-21T05:55:23.381703Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-21T05:58:32.040264Z" count="11"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/test1/fibo.c" added="2026-07-21T08:24:51.640080Z" modified="2026-07-21T08:36:16.608631Z" visited="2026-07-21T08:24:51.640081Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-21T08:36:16.608629Z" count="19"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/test1/prime.c" added="2026-07-21T08:42:26.840592Z" modified="2026-07-21T08:57:40.089728Z" visited="2026-07-21T08:42:26.840594Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-21T08:57:40.089725Z" count="17"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/test1/md.c" added="2026-07-21T09:16:34.479180Z" modified="2026-07-21T09:16:34.479185Z" visited="2026-07-21T09:16:34.479182Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-21T09:16:34.479183Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/test1/pali.c" added="2026-07-21T09:37:53.104979Z" modified="2026-07-21T09:38:46.201844Z" visited="2026-07-21T09:37:53.104980Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-21T09:38:46.201842Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/test1/swapdigits.c" added="2026-07-21T10:06:15.863795Z" modified="2026-07-21T10:06:15.863800Z" visited="2026-07-21T10:06:15.863796Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-21T10:06:15.863797Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/test1/flswap.c" added="2026-07-22T04:04:18.390499Z" modified="2026-07-22T04:07:40.777215Z" visited="2026-07-22T04:04:18.390500Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-22T04:07:40.777214Z" count="8"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/swap/swap1.c" added="2026-07-22T04:41:34.852639Z" modified="2026-07-22T04:42:27.955831Z" visited="2026-07-22T04:41:34.852640Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-22T04:42:27.955830Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/test1/prime1.c" added="2026-07-22T04:49:14.099930Z" modified="2026-07-22T05:52:41.246577Z" visited="2026-07-22T04:49:14.099930Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-22T05:52:41.246576Z" count="83"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/ATM.c" added="2026-07-22T08:39:33.095357Z" modified="2026-07-22T09:04:19.081907Z" visited="2026-07-22T08:39:33.095358Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-22T09:04:19.081906Z" count="20"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/pointers/pointer1.c" added="2026-07-23T04:24:16.037534Z" modified="2026-07-23T04:41:14.844399Z" visited="2026-07-23T04:24:16.037535Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-23T04:41:14.844398Z" count="13"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/pointers/pointer2.c" added="2026-07-23T04:45:58.909236Z" modified="2026-07-23T04:49:15.106193Z" visited="2026-07-23T04:45:58.909236Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-23T04:49:15.105935Z" count="7"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/array/array1.c" added="2026-07-23T05:43:53.986615Z" modified="2026-07-23T05:59:18.698671Z" visited="2026-07-23T05:43:53.986616Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-23T05:59:18.698670Z" count="7"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/array/array2.c" added="2026-07-23T08:04:56.554604Z" modified="2026-07-23T08:06:20.348611Z" visited="2026-07-23T08:04:56.554605Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-23T08:06:20.348610Z" count="5"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/array/array3.c" added="2026-07-23T08:24:06.690035Z" modified="2026-07-23T08:28:27.922060Z" visited="2026-07-23T08:24:06.690036Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-23T08:28:27.922057Z" count="8"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/array/array4.c" added="2026-07-23T08:30:29.038182Z" modified="2026-07-23T08:39:29.747080Z" visited="2026-07-23T08:30:29.038183Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-23T08:39:29.747078Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/array/array5.c" added="2026-07-23T08:34:02.710663Z" modified="2026-07-23T08:34:02.710667Z" visited="2026-07-23T08:34:02.710664Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-23T08:34:02.710665Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/array/array6.c" added="2026-07-23T09:04:54.576679Z" modified="2026-07-23T09:04:54.576681Z" visited="2026-07-23T09:04:54.576679Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-23T09:04:54.576680Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/array6.c" added="2026-07-23T09:16:00.610501Z" modified="2026-07-23T09:42:40.691760Z" visited="2026-07-23T09:16:00.610501Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-23T09:42:40.691758Z" count="7"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/array/array7.c" added="2026-07-23T15:41:46.052379Z" modified="2026-07-24T09:27:15.156708Z" visited="2026-07-23T15:41:46.052381Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-24T09:27:15.156707Z" count="31"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/array/array8.c" added="2026-07-23T15:51:27.735692Z" modified="2026-07-24T09:26:38.499401Z" visited="2026-07-23T15:51:27.735693Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-24T09:26:38.499400Z" count="10"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/array/array9.c" added="2026-07-24T09:00:31.329284Z" modified="2026-07-24T09:36:45.717064Z" visited="2026-07-24T09:00:31.329284Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-24T09:36:45.717063Z" count="22"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/array/arra10.c" added="2026-07-24T09:42:52.523083Z" modified="2026-07-24T15:37:11.209017Z" visited="2026-07-24T09:42:52.523084Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-24T15:37:11.209015Z" count="41"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/array/array11.c" added="2026-07-24T15:10:47.231121Z" modified="2026-07-24T15:18:29.186946Z" visited="2026-07-24T15:10:47.231122Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-24T15:18:29.186945Z" count="13"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/array/array12.c" added="2026-07-24T15:31:19.007533Z" modified="2026-07-24T15:46:39.295697Z" visited="2026-07-24T15:31:19.007534Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-24T15:46:39.295695Z" count="15"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/array/array13.c" added="2026-07-24T15:47:35.206474Z" modified="2026-07-24T15:50:48.495624Z" visited="2026-07-24T15:47:35.206476Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-24T15:50:48.495619Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/array/array14.c" added="2026-07-24T15:51:39.176236Z" modified="2026-07-24T15:51:39.176239Z" visited="2026-07-24T15:51:39.176236Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-24T15:51:39.176237Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/array/array15.c" added="2026-07-25T05:27:29.538597Z" modified="2026-07-25T05:37:29.285123Z" visited="2026-07-25T05:27:29.538598Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-25T05:37:29.285122Z" count="9"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/day01/task1.c" added="2026-07-26T10:34:32.977549Z" modified="2026-07-26T10:36:04.664800Z" visited="2026-07-26T10:34:32.977550Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-26T10:36:04.664798Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/day01/task2.c" added="2026-07-26T10:41:44.540220Z" modified="2026-07-26T10:43:13.143204Z" visited="2026-07-26T10:41:44.540222Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-26T10:43:13.143203Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/strings/string1.c" added="2026-07-27T04:04:41.358004Z" modified="2026-07-27T04:16:09.720885Z" visited="2026-07-27T04:04:41.358004Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-27T04:16:09.720884Z" count="7"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/strings/vc.c" added="2026-07-27T04:26:24.160262Z" modified="2026-07-27T04:33:01.972231Z" visited="2026-07-27T04:26:24.160263Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-27T04:33:01.972230Z" count="7"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/arrays/readprintarr.c" added="2026-07-28T13:07:55.675128Z" modified="2026-07-28T13:09:42.242235Z" visited="2026-07-28T13:07:55.675128Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-28T13:09:42.242234Z" count="6"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/arrays/sumarr.c" added="2026-07-28T13:10:42.088867Z" modified="2026-07-28T13:14:28.713156Z" visited="2026-07-28T13:10:42.088868Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-28T13:14:28.713155Z" count="7"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/arrays/avgarr.c" added="2026-07-28T13:14:07.238831Z" modified="2026-07-28T13:16:51.004390Z" visited="2026-07-28T13:14:07.238832Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-28T13:16:51.004390Z" count="7"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/arrays/maxarr.c" added="2026-07-28T13:19:19.005152Z" modified="2026-07-28T15:46:36.784265Z" visited="2026-07-28T13:19:19.005153Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-28T15:46:36.784264Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/arrays/minarr.c" added="2026-07-28T13:20:51.982517Z" modified="2026-07-28T13:20:51.982519Z" visited="2026-07-28T13:20:51.982517Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-28T13:20:51.982518Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/arrays/evenoddarr.c" added="2026-07-28T13:23:18.056694Z" modified="2026-07-28T15:34:51.264128Z" visited="2026-07-28T13:23:18.056695Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-28T15:34:51.264127Z" count="6"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/arrays/posnegarr.c" added="2026-07-28T13:28:10.455929Z" modified="2026-07-28T13:35:38.622958Z" visited="2026-07-28T13:28:10.455930Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-28T13:35:38.622957Z" count="7"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/arrays/lineaearr.c" added="2026-07-28T13:37:39.231173Z" modified="2026-07-28T13:41:52.244830Z" visited="2026-07-28T13:37:39.231173Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-28T13:41:52.244829Z" count="7"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/arrays/freqarr.c" added="2026-07-28T13:43:20.148629Z" modified="2026-07-28T13:43:20.148632Z" visited="2026-07-28T13:43:20.148630Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-28T13:43:20.148630Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/arrays/revarr.c" added="2026-07-28T13:47:18.052587Z" modified="2026-07-28T13:50:22.444671Z" visited="2026-07-28T13:47:18.052587Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-28T13:50:22.444670Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/arrays/revarr2.c" added="2026-07-28T13:49:45.034616Z" modified="2026-07-28T13:49:45.034619Z" visited="2026-07-28T13:49:45.034616Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-28T13:49:45.034617Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/arrays/copyarr.c" added="2026-07-28T13:51:35.654547Z" modified="2026-07-28T13:58:38.108504Z" visited="2026-07-28T13:51:35.654547Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-28T13:58:38.108503Z" count="18"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/arrays/repnegarr.c" added="2026-07-28T13:58:32.845044Z" modified="2026-07-28T14:00:04.675067Z" visited="2026-07-28T13:58:32.845045Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-28T14:00:04.675066Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/arrays/mularr.c" added="2026-07-28T15:33:13.648308Z" modified="2026-07-28T15:33:13.648310Z" visited="2026-07-28T15:33:13.648308Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-28T15:33:13.648309Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/arrays/sumevenarr.c" added="2026-07-28T15:36:05.354641Z" modified="2026-07-28T15:36:05.354644Z" visited="2026-07-28T15:36:05.354641Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-28T15:36:05.354643Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/arrays/smallbigarr.c" added="2026-07-28T15:41:17.711849Z" modified="2026-07-28T15:44:19.829346Z" visited="2026-07-28T15:41:17.711850Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-28T15:44:19.829345Z" count="5"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/arrays/2lararr.c" added="2026-07-28T15:48:43.608163Z" modified="2026-07-28T15:51:11.157922Z" visited="2026-07-28T15:48:43.608164Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-28T15:51:11.157921Z" count="8"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/arrays/2smallarr.c" added="2026-07-28T15:51:42.287557Z" modified="2026-07-28T15:52:22.960122Z" visited="2026-07-28T15:51:42.287557Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-28T15:52:22.960121Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/arrays/checkascarr.c" added="2026-07-28T15:54:22.054566Z" modified="2026-07-28T15:57:52.663329Z" visited="2026-07-28T15:54:22.054567Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-28T15:57:52.663327Z" count="6"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/arrays/checkdesarr.c" added="2026-07-28T15:58:25.101030Z" modified="2026-07-28T15:58:25.101032Z" visited="2026-07-28T15:58:25.101030Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-28T15:58:25.101031Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/strings/getstr.c" added="2026-07-28T16:05:47.325609Z" modified="2026-07-28T16:06:41.792624Z" visited="2026-07-28T16:05:47.325609Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-28T16:06:41.792623Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/strings/strlen.c" added="2026-07-28T16:13:07.477997Z" modified="2026-07-31T09:20:07.178290Z" visited="2026-07-28T16:13:07.477997Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-31T09:20:07.178288Z" count="7"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/strings/countvow.c" added="2026-07-28T16:17:02.240020Z" modified="2026-07-28T16:18:20.237576Z" visited="2026-07-28T16:17:02.240021Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-28T16:18:20.237575Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/strings/sentence.c" added="2026-07-29T04:07:01.647202Z" modified="2026-07-29T15:04:24.439579Z" visited="2026-07-29T04:07:01.647203Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-29T15:04:24.439577Z" count="19"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/structures/structex.c" added="2026-07-29T04:28:21.691072Z" modified="2026-07-29T04:37:45.904250Z" visited="2026-07-29T04:28:21.691072Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-29T04:37:45.904249Z" count="12"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/structures/threestustruct.c" added="2026-07-29T04:49:24.688913Z" modified="2026-07-29T05:24:45.673412Z" visited="2026-07-29T04:49:24.688913Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-29T05:24:45.673411Z" count="8"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/strings/remthe.c" added="2026-07-29T06:27:21.808753Z" modified="2026-07-29T06:51:36.333515Z" visited="2026-07-29T06:27:21.808754Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-29T06:51:36.333513Z" count="26"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/structures/books.c" added="2026-07-29T09:31:51.004272Z" modified="2026-07-29T09:36:48.471967Z" visited="2026-07-29T09:31:51.004272Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-29T09:36:48.471965Z" count="7"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/structures/books2.c" added="2026-07-29T09:40:14.580189Z" modified="2026-07-29T09:40:47.661720Z" visited="2026-07-29T09:40:14.580190Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-29T09:40:47.661718Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/strings/strrev.c" added="2026-07-29T14:13:27.719309Z" modified="2026-07-29T14:23:30.346073Z" visited="2026-07-29T14:13:27.719309Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-29T14:23:30.346073Z" count="14"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/strings/palindrome.c" added="2026-07-29T14:27:54.623861Z" modified="2026-07-29T15:11:31.703414Z" visited="2026-07-29T14:27:54.623863Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-29T15:11:31.703413Z" count="17"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/strings/lowertoupper.c" added="2026-07-29T14:46:18.798746Z" modified="2026-07-29T14:47:27.650216Z" visited="2026-07-29T14:46:18.798747Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-29T14:47:27.650215Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/strings/uppertolower.c" added="2026-07-29T14:48:44.899300Z" modified="2026-07-29T14:48:44.899303Z" visited="2026-07-29T14:48:44.899301Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-29T14:48:44.899301Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/strings/frequency.c" added="2026-07-29T14:52:46.184905Z" modified="2026-07-29T14:56:53.001037Z" visited="2026-07-29T14:52:46.184906Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-29T14:56:53.001036Z" count="6"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/strings/replace.c" added="2026-07-29T14:56:33.124699Z" modified="2026-07-29T15:33:02.142103Z" visited="2026-07-29T14:56:33.124699Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-29T15:33:02.142102Z" count="8"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/strings/remspace.c" added="2026-07-29T15:03:03.415868Z" modified="2026-07-29T15:08:35.659491Z" visited="2026-07-29T15:03:03.415869Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-29T15:08:35.659490Z" count="7"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/strings/compare.c" added="2026-07-29T15:10:34.913936Z" modified="2026-07-29T15:18:32.777004Z" visited="2026-07-29T15:10:34.913937Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-29T15:18:32.777003Z" count="10"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/strings/concat.c" added="2026-07-29T15:18:25.596734Z" modified="2026-07-29T15:27:22.592767Z" visited="2026-07-29T15:18:25.596734Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-29T15:27:22.592765Z" count="13"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/strings/copy.c" added="2026-07-29T15:29:33.976244Z" modified="2026-07-31T09:22:33.081168Z" visited="2026-07-29T15:29:33.976245Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-31T09:22:33.081081Z" count="11"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/strings/check.c" added="2026-07-29T15:34:17.145680Z" modified="2026-07-29T15:35:15.446990Z" visited="2026-07-29T15:34:17.145680Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-29T15:35:15.446990Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/strings/firstoccur.c" added="2026-07-29T15:37:29.447871Z" modified="2026-07-30T05:18:25.607770Z" visited="2026-07-29T15:37:29.447872Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-30T05:18:25.607769Z" count="7"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/strings/beep.c" added="2026-07-30T06:29:45.935470Z" modified="2026-07-30T06:29:45.935472Z" visited="2026-07-30T06:29:45.935470Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-30T06:29:45.935471Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/files/studfiles.c" added="2026-07-30T09:02:06.136616Z" modified="2026-07-30T09:57:18.507091Z" visited="2026-07-30T09:02:06.136617Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-30T09:57:18.507090Z" count="25"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/strings/strings.c" added="2026-07-30T16:24:30.938151Z" modified="2026-07-31T08:46:17.820701Z" visited="2026-07-30T16:24:30.938152Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-31T08:46:17.820699Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/Downloads/WhatsApp%20Image%202026-07-31%20at%201.36.13%20PM.jpeg" added="2026-07-31T08:09:36.005452Z" modified="2026-07-31T08:09:36.005455Z" visited="2026-07-31T08:09:36.005453Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/jpeg"/>
+        <bookmark:applications>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-07-31T08:09:36.005454Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/workbooks/c/strings/coordinate.c" added="2026-07-31T08:46:12.395059Z" modified="2026-07-31T08:46:12.395061Z" visited="2026-07-31T08:46:12.395060Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-07-31T08:46:12.395060Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/Miniprojects_C/project1/gueesing_number.c" added="2026-08-05T14:00:15.975813Z" modified="2026-08-05T15:28:04.975365Z" visited="2026-08-05T14:00:15.975814Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-05T15:28:04.975357Z" count="32"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/Miniprojects_C/project1/guess2.c" added="2026-08-05T15:28:49.178470Z" modified="2026-08-05T15:28:49.178476Z" visited="2026-08-05T15:28:49.178471Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-05T15:28:49.178473Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/Miniprojects_C/project1/even_or_odd.c" added="2026-08-05T15:40:40.865758Z" modified="2026-08-05T15:49:57.373463Z" visited="2026-08-05T15:40:40.865759Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-05T15:49:57.373461Z" count="13"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/Miniprojects_C/project1/cointoss.c" added="2026-08-05T15:52:44.119963Z" modified="2026-08-05T15:54:22.015156Z" visited="2026-08-05T15:52:44.119964Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-05T15:54:22.015154Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/Miniprojects_C/project1/dieroll.c" added="2026-08-06T08:01:59.940571Z" modified="2026-08-06T08:01:59.940576Z" visited="2026-08-06T08:01:59.940572Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-06T08:01:59.940574Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/classexercise/studentdetails.c" added="2026-08-06T08:19:28.490675Z" modified="2026-08-06T08:46:22.837159Z" visited="2026-08-06T08:19:28.490676Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-06T08:46:22.837157Z" count="28"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/classexercise/employee_details.c" added="2026-08-06T09:07:45.341519Z" modified="2026-08-06T09:40:07.303820Z" visited="2026-08-06T09:07:45.341519Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-06T09:40:07.303818Z" count="14"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/classexercise/rectangle.c" added="2026-08-06T09:40:01.625735Z" modified="2026-08-06T14:15:57.181867Z" visited="2026-08-06T09:40:01.625735Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-06T14:15:57.181866Z" count="11"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/classexercise/complex_addition.c" added="2026-08-06T14:31:07.777487Z" modified="2026-08-06T14:32:15.954292Z" visited="2026-08-06T14:31:07.777488Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-06T14:32:15.954291Z" count="6"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/classexercise/books.c" added="2026-08-06T15:44:03.354979Z" modified="2026-08-07T09:45:15.813348Z" visited="2026-08-06T15:44:03.354980Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-07T09:45:15.813346Z" count="19"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/trash/1.c" added="2026-08-07T04:17:19.512445Z" modified="2026-08-07T04:18:49.563415Z" visited="2026-08-07T04:17:19.512446Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-07T04:18:49.563413Z" count="5"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/trash/2.c" added="2026-08-07T04:33:36.642167Z" modified="2026-08-07T04:37:45.993801Z" visited="2026-08-07T04:33:36.642168Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-07T04:37:45.993800Z" count="5"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/trash/3.c" added="2026-08-07T05:17:45.134554Z" modified="2026-08-07T05:19:52.403491Z" visited="2026-08-07T05:17:45.134555Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-07T05:19:52.403487Z" count="8"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/trash/4.c" added="2026-08-07T06:00:05.188673Z" modified="2026-08-07T06:15:49.770924Z" visited="2026-08-07T06:00:05.188674Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-07T06:15:49.770922Z" count="7"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/trash/5.c" added="2026-08-07T06:29:29.563086Z" modified="2026-08-07T06:30:34.960360Z" visited="2026-08-07T06:29:29.563087Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-07T06:30:34.960358Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/trash/6.c" added="2026-08-07T06:40:46.533414Z" modified="2026-08-07T06:42:22.960295Z" visited="2026-08-07T06:40:46.533415Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-07T06:42:22.960292Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/trash/calc.c" added="2026-08-07T08:19:48.731404Z" modified="2026-08-07T08:22:07.793549Z" visited="2026-08-07T08:19:48.731405Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-07T08:22:07.793548Z" count="5"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/trash/7.c" added="2026-08-07T09:04:56.604862Z" modified="2026-08-07T09:04:56.604868Z" visited="2026-08-07T09:04:56.604862Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-07T09:04:56.604865Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/trash/8.c" added="2026-08-10T04:22:40.455446Z" modified="2026-08-10T04:28:07.946661Z" visited="2026-08-10T04:22:40.455446Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-10T04:28:07.946660Z" count="9"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/trash/9.c" added="2026-08-10T04:56:12.513014Z" modified="2026-08-10T05:20:53.940791Z" visited="2026-08-10T04:56:12.513015Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-10T05:20:53.940789Z" count="14"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/trash/10.c" added="2026-08-10T05:39:27.740618Z" modified="2026-08-10T06:22:04.974949Z" visited="2026-08-10T05:39:27.740619Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-10T06:22:04.974948Z" count="14"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/trash/11.c" added="2026-08-10T06:41:00.904135Z" modified="2026-08-10T06:53:27.433086Z" visited="2026-08-10T06:41:00.904136Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-10T06:53:27.433084Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/trash/data.txt" added="2026-08-10T06:43:29.898668Z" modified="2026-08-10T06:44:27.450638Z" visited="2026-08-10T06:43:29.898669Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-10T06:44:27.450637Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/trash/filehandling/1.c" added="2026-08-10T08:08:38.495363Z" modified="2026-08-10T08:29:44.357881Z" visited="2026-08-10T08:08:38.495364Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-10T08:29:44.357879Z" count="6"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/trash/filehandling/text.txt" added="2026-08-10T08:09:38.243550Z" modified="2026-08-10T08:09:38.243554Z" visited="2026-08-10T08:09:38.243550Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-10T08:09:38.243551Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/trash/filehandling/2.c" added="2026-08-10T08:17:00.172565Z" modified="2026-08-10T08:26:48.006096Z" visited="2026-08-10T08:17:00.172566Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-10T08:26:48.006094Z" count="9"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/trash/filehandling/3.c" added="2026-08-10T09:04:10.062916Z" modified="2026-08-11T10:13:02.365167Z" visited="2026-08-10T09:04:10.062916Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-11T10:13:02.365134Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/trash/filehandling/4.c" added="2026-08-10T09:07:14.781364Z" modified="2026-08-11T10:16:40.115641Z" visited="2026-08-10T09:07:14.781365Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-11T10:16:40.115608Z" count="5"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/trash/filehandling/example.c" added="2026-08-11T06:41:00.227137Z" modified="2026-08-11T06:43:48.844073Z" visited="2026-08-11T06:41:00.227137Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-11T06:43:48.844071Z" count="5"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/trash/filehandling/exec.c" added="2026-08-12T04:25:34.739199Z" modified="2026-08-12T04:31:36.984313Z" visited="2026-08-12T04:25:34.739200Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-12T04:31:36.984311Z" count="10"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/trash/filehandling/zombie.c" added="2026-08-12T04:42:17.173856Z" modified="2026-08-12T04:44:29.137266Z" visited="2026-08-12T04:42:17.173858Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-12T04:44:29.137264Z" count="5"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/trash/filehandling/addinchild.c" added="2026-08-12T06:56:18.125035Z" modified="2026-08-12T06:56:18.125039Z" visited="2026-08-12T06:56:18.125035Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-12T06:56:18.125037Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/cprg/trash/filehandling/fcfs.c" added="2026-08-14T06:34:58.208398Z" modified="2026-08-14T06:40:26.882792Z" visited="2026-08-14T06:34:58.208400Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-csrc"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-14T06:40:26.882789Z" count="7"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/dexter/.gitignore" added="2026-08-15T08:40:31.779238Z" modified="2026-08-15T08:42:20.179517Z" visited="2026-08-15T08:40:31.779238Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="gedit" exec="&apos;gedit %u&apos;" modified="2026-08-15T08:42:20.179516Z" count="4"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>

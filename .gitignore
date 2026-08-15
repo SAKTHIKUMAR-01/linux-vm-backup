@@ -1,0 +1,35 @@
+# ===== SECRETS =====
+.ssh/
+.aws/
+.gnupg/
+.local/share/keyrings/
+.env
+.env.*
+*.pem
+*.key
+
+# ===== LINUX USER CONFIG / CACHE =====
+.config/
+.local/state/
+.local/share/gvfs-metadata/
+.local/share/gnome-shell/
+.local/share/gnome-settings-daemon/
+.local/share/recently-used.xbel/
+.local/share/nautilus/
+.local/share/gedit/
+.local/share/rhythmbox/
+.local/share/evolution/
+.local/share/user-session-migration/
+.cache/
+snap/
+
+# ===== SHELL HISTORY =====
+.bash_history
+.lesshst
+
+# ===== C BUILD OUTPUT =====
+a.out
+*.o
+
+# ===== TEMP/BACKUP FILES =====
+*.save
